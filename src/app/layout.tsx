@@ -19,7 +19,6 @@ import {
   COMPANY_NAME,
   NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION,
   NEXT_PUBLIC_GTAG_ID,
-  NEXT_PUBLIC_SITE_URL,
   SITE_URL,
 } from "@/data/constants";
 import { cn, generateKeywords } from "@/lib/utils";
@@ -102,7 +101,7 @@ export async function generateMetadata(
       type: "article",
     },
     applicationName: COMPANY_NAME,
-    metadataBase: new URL(NEXT_PUBLIC_SITE_URL!),
+    metadataBase: new URL(SITE_URL || "http://localhost:3000"),
   };
 }
 
