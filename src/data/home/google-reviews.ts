@@ -7,16 +7,16 @@ export const googleReviews = {
       id: 9,
       title: "Excellent Removal Service",
       description:
-        "Great service - punctual, tidy and careful. Two loads transported, and nothing broken or damaged. And a great price! Very happy to recommend.",
-      name: "Ailsa McLaren",
-      date: "2 months ago",
+        "Fantastic service from start to finish! The team did an amazing job with both the removal and cleaning. They were professional, efficient, careful, and made the whole moving process so smooth and stress-free. Everything was left spotless. Highly recommend Multi Removal & cleaning services to anyone looking for excellent removal and cleaning services. Thank you for the wonderful job!",
+      name: "Gud Bahadur",
+      date: "1 months ago",
     },
     {
       id: 10,
       title: "Efficient Moving Service",
       description:
-        "Mahesh and his offsider moved my friend just recently. It was a big task but they were efficient, punctual and got it all done with nothing broken or damaged. I'd recommend to anyone. Cheers fellas.",
-      name: "Ayla Williams",
+        "Great service! Friendly, professional and efficient team. Everything was handled with care. Highly recommended!",
+      name: "Roshan Shahi",
       date: "1 month ago",
     },
     {
@@ -55,7 +55,7 @@ export const googleReviews = {
       id: 5,
       title: "Great Moving Service",
       description:
-      "Mahesh and team were super- efficient, accommodating and went beyond what we agreed upon. Highly recommended, will hire them again if needed. I have tried couple of removalists until now and believe me they have been the best. Jobs completed- end of lease cleaning, packing and moving. They even dismantled and set up a Vuly trampoline.",
+        "Mahesh and team were super- efficient, accommodating and went beyond what we agreed upon. Highly recommended, will hire them again if needed. I have tried couple of removalists until now and believe me they have been the best. Jobs completed- end of lease cleaning, packing and moving. They even dismantled and set up a Vuly trampoline.",
       name: "Tarun",
       date: "3 months ago",
     },
@@ -63,7 +63,7 @@ export const googleReviews = {
       id: 6,
       title: "Great Moving Service",
       description:
-      "Thank you Mahesh and the team at Multi Removal & Cleaning Services. Messaged the team at 9am and both lounges were removed by 11am on a Saturday. 🙏",
+        "Thank you Mahesh and the team at Multi Removal & Cleaning Services. Messaged the team at 9am and both lounges were removed by 11am on a Saturday. 🙏",
       name: "Ian Chan",
       date: "2 months ago",
     },
