@@ -1,7 +1,6 @@
 import React from "react";
 
 import Footer from "@/components/layout/footer";
-import Snowfall from "@/components/layout/snow-fall";
 
 export default function SiteLayout({
   children,
@@ -10,7 +9,7 @@ export default function SiteLayout({
 }>) {
   return (
     <div>
-      <Snowfall />
+      {/* <Snowfall /> */}
       {children}
       <Footer />
     </div>
